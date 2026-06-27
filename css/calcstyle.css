@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: rgb(27, 27, 27);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  border-radius: 28px;
+  background: rgba(199, 199, 199, 0.95);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 32px 0 36px 0;
+  border: 1.5px solid #e0e7ef;
+}
+
+.display {
+  height: 72px;
+  width: 88%;
+  margin: 0 0 24px 0;
+  border-radius: 18px;
+  background: #232526;
+  color: #fff;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 24px;
+  font-size: 2.4rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  letter-spacing: 2px;
+  border: 1.5px solid #e0e7ef;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 16px;
+  padding: 0 18px;
+}
+
+.btn,
+.operator {
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f8fafc 60%, #e0e7ef 100%);
+  border: 1.5px solid #e0e7ef;
+  padding: 22px;
+  color: #232526;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.35rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  transition:
+    background 0.18s,
+    color 0.18s,
+    transform 0.12s,
+    box-shadow 0.18s;
+  cursor: pointer;
+  outline: none;
+}
+
+.btn:hover,
+.operator:hover {
+  background: linear-gradient(135deg, #141414 60%, #252a2b 100%);
+  color: #fff;
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 4px 16px rgba(102, 166, 255, 0.18);
+}
+
+.btneval {
+  background: linear-gradient(135deg, #ff512f 60%, #f09819 100%);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  box-shadow: 0 2px 16px rgba(255, 81, 47, 0.13);
+}
+
+.btneval:hover {
+  background: linear-gradient(135deg, #f09819 60%, #ff512f 100%);
+  color: #fff;
+  border: none;
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 6px 24px rgba(255, 81, 47, 0.18);
+}
+
+.display:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px #66a6ff44;
+}
